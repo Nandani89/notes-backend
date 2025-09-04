@@ -1,0 +1,21 @@
+package com.notesapp.notes_backend;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@SpringBootApplication
+@RestController
+public class NotesBackendApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(NotesBackendApplication.class, args);
+    }
+
+    // Add a simple test endpoint
+    @GetMapping("/test")
+    public String test() {
+        return "Backend is running!";
+    }
+}
